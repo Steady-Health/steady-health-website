@@ -1,326 +1,250 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Steady — Apple Watch-first body intelligence</title>
-<meta name="description" content="Steady turns the health data your Apple Watch already collects into a private circadian coach, recovery radar, and daily plan tuned to your personal baseline. On-device. Fully private.">
+<title>Steady: your Apple Watch, read every morning</title>
+<meta name="description" content="Steady turns the health data your Apple Watch already collects into a daily health score, a circadian plan and a recovery radar, tuned to your own baseline and processed on your device.">
+<meta name="theme-color" content="#0E0D11">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- Open Graph / social sharing -->
 <meta property="og:type"        content="website">
 <meta property="og:url"         content="https://steady-health.app/">
-<meta property="og:title"       content="Steady — Apple Watch-first body intelligence">
-<meta property="og:description" content="A private circadian coach, recovery radar, and daily plan tuned to your personal baseline. On-device. Fully private.">
-<meta property="og:image"       content="https://steady-health.app/apple-touch-icon.png">
-<meta name="twitter:card"       content="summary">
-<meta name="twitter:image"      content="https://steady-health.app/apple-touch-icon.png">
+<meta property="og:title"       content="Steady: your Apple Watch, read every morning">
+<meta property="og:description" content="A daily health score, circadian plan and recovery radar, tuned to your own baseline. Private and on device.">
+<meta property="og:image"       content="https://steady-health.app/assets/og-image.png">
+<meta name="twitter:card"       content="summary_large_image">
+<meta name="twitter:image"      content="https://steady-health.app/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=3">
+<script>document.documentElement.classList.add("js");</script>
 </head>
-<body id="top">
-  <div class="field" aria-hidden="true"></div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- NAV -->
-  <div class="nav-wrap">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#top"><img src="assets/app-icon.png" alt="Steady">Steady</a>
-      <div class="nav-links">
-        <a href="#tour">Product</a>
-        <a href="#radar">Health Radar</a>
-        <a href="#watch">Apple Watch</a>
-        <a href="#privacy">Privacy</a>
-      </div>
-      <div class="nav-right">
-        <a class="btn-appstore sm" href="https://apps.apple.com/app/steady-health/id6761733543" aria-label="Download Steady on the App Store">
-          <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-          <span class="as-text"><span class="as-sm">Download on the</span><span class="as-lg">App Store</span></span>
-        </a>
-      </div>
-    </nav>
-  </div>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top"><img src="assets/app-icon.png" alt="" width="28" height="28">Steady</a>
+    <div class="nav-links">
+      <a href="#day">Your day</a>
+      <a href="#tour">The app</a>
+      <a href="#watch">Apple Watch</a>
+      <a href="#privacy">Privacy</a>
+    </div>
+    <a class="appstore sm" href="https://apps.apple.com/app/steady-health/id6761733543" aria-label="Download Steady on the App Store">
+      <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+      <span>App Store</span>
+    </a>
+  </nav>
 
-  <!-- HERO -->
-  <header class="hero shell">
-    <div class="hero-grid">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">Apple Watch-first body intelligence</p>
-        <h1>Your rhythm,<br><span class="grad">decoded</span> before<br>the day starts.</h1>
-        <p class="lede">Steady reads the signals your Apple Watch already collects and returns a daily health score, a circadian schedule, and a recovery radar — tuned to your personal baseline, processed entirely on device.</p>
-        <div class="hero-actions">
-          <a class="btn-appstore" href="https://apps.apple.com/app/steady-health/id6761733543" aria-label="Download Steady on the App Store">
+  <main id="main">
+    <!-- HERO: the icon, drawn live. A pulse crosses the horizon and settles as the sun rises. -->
+    <header class="hero" id="top">
+      <div class="hero-copy">
+        <h1>Your rhythm, read before the day starts.</h1>
+        <p class="lede">Steady reads the signals your Apple Watch collects overnight and gives you a health score, a plan for your energy and a recovery check each morning. It learns your normal, and it all happens on your iPhone.</p>
+        <div class="actions">
+          <a class="appstore" href="https://apps.apple.com/app/steady-health/id6761733543" aria-label="Download Steady on the App Store">
             <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-            <span class="as-text"><span class="as-sm">Download on the</span><span class="as-lg">App Store</span></span>
+            <span><small>Download on the</small>App Store</span>
           </a>
-          <a class="btn btn-ghost" href="#tour">Take the tour →</a>
-        </div>
-        <div class="signal-rail" aria-label="Tracked health signals">
-          <span>HRV</span><span>resting HR</span><span>sleep</span>
-          <span>respiration</span><span>temperature</span><span>SpO₂</span><span>strain</span>
+          <a class="text-link" href="#tour">See the app</a>
         </div>
       </div>
 
-      <div class="stage reveal" style="--d:120ms">
-        <div class="stage-glow"></div>
-        <div class="hero-phone device">
-          <span class="island"></span>
-          <img src="assets/today.png" alt="Steady Today screen — energy orb and health, sleep and recovery scores" width="1170" height="2532" loading="eager">
-        </div>
-        <div class="hero-watch watch-frame">
-          <img src="assets/watch-health.png" alt="Steady on Apple Watch showing a health score of 94" width="416" height="496" loading="eager">
-        </div>
+      <div class="horizon" aria-hidden="true">
+        <div class="glow"></div>
+        <svg class="mark" viewBox="0 0 1000 400">
+          <defs>
+            <linearGradient id="sun-fill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFD9BF"/><stop offset=".55" stop-color="#FF9466"/><stop offset="1" stop-color="#FF6F7D"/>
+            </linearGradient>
+            <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FF8A70" stop-opacity=".38"/><stop offset="1" stop-color="#FF8A70" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="sky"><rect width="1000" height="300"/></clipPath>
+          </defs>
+          <g clip-path="url(#sky)"><circle class="sun" cx="500" cy="300" r="230" fill="url(#sun-fill)"/></g>
+          <g class="reflection" fill="url(#water)">
+            <rect x="335" y="328" width="330" height="16" rx="8"/>
+            <rect x="385" y="358" width="230" height="13" rx="6.5" opacity=".7"/>
+            <rect x="435" y="384" width="130" height="10" rx="5" opacity=".5"/>
+          </g>
+          <path class="pulse" pathLength="1" d="M0 300 H325 L367 160 L413 392 L450 300 H1000">
+            <animate id="settle" attributeName="d" dur="1.2s" begin="indefinite" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"
+              values="M0 300 H325 L367 160 L413 392 L450 300 H1000;M0 300 H325 L367 237 L413 368 L450 300 H1000"/>
+          </path>
+        </svg>
       </div>
-    </div>
-  </header>
 
-  <!-- TRUST -->
-  <section class="trust shell reveal">
-    <div class="trust-inner">
-      <span class="trust-label">Runs entirely on Apple's on-device stack</span>
-      <span class="trust-logo">HealthKit</span>
-      <span class="trust-logo">Apple Watch</span>
-      <span class="trust-logo">watchOS</span>
-      <span class="trust-logo">Core ML</span>
-      <span class="trust-logo">WeatherKit</span>
-    </div>
-  </section>
+      <figure class="hero-phone">
+        <div class="device"><img src="assets/today.jpg" alt="Steady's Today screen: Peak Energy, with Health 95, Sleep 88 and Recovery 53" width="780" height="1688"></div>
+      </figure>
+    </header>
 
-  <!-- METRICS -->
-  <section class="shell">
-    <div class="metrics reveal">
-      <div class="metric"><strong data-count="6">6 signals</strong><span>read from your wrist every night</span></div>
-      <div class="metric"><strong data-count="7">7 nights</strong><span>to form your personal baseline</span></div>
-      <div class="metric"><strong data-count="0">0 servers</strong><span>health processing stays on device</span></div>
-    </div>
-  </section>
+    <section class="facts" aria-label="At a glance">
+      <p><strong>Six signals</strong> read from your wrist each night: heart rate variability, resting heart rate, sleep, breathing rate, wrist temperature and blood oxygen.</p>
+      <p><strong>Seven nights</strong> to learn your personal baseline, so every score compares you with you.</p>
+      <p><strong>No servers.</strong> Your health data is processed on your iPhone and Apple Watch, and never leaves them.</p>
+    </section>
 
-  <!-- ENERGY STATES -->
-  <section class="section shell" id="rhythm">
-    <div class="section-head reveal">
-      <p class="eyebrow">The energy curve</p>
-      <h2>Steady knows which version of your day you're in.</h2>
-      <p class="lede">From last night's sleep, Steady predicts your energy hour by hour and names the window you're in — so you spend focus where it lands, not where the calendar says.</p>
-    </div>
-    <div class="states">
-      <div class="state reveal">
-        <span class="dot" style="background:#4ade80;box-shadow:0 0 12px #4ade80"></span>
-        <h3>Peak</h3>
-        <p>Your sharpest window. Protect it for deep work and hard decisions.</p>
-        <span class="mono">09:00 – 13:00</span>
+    <!-- ENERGY: the day as a curve. The four windows are a real sequence in time. -->
+    <section class="day" id="day">
+      <div class="section-head">
+        <h2>Steady knows which part of your day you're in.</h2>
+        <p class="lede">From last night's sleep, Steady predicts your energy hour by hour and names the window you're in. Spend your focus where it lands, not where the calendar puts it.</p>
       </div>
-      <div class="state reveal" style="--d:70ms">
-        <span class="dot" style="background:#5fe7ff;box-shadow:0 0 12px #5fe7ff"></span>
-        <h3>Steady</h3>
-        <p>Reliable, even energy. Good for meetings, admin, and momentum.</p>
-        <span class="mono">13:00 – 14:30</span>
-      </div>
-      <div class="state reveal" style="--d:140ms">
-        <span class="dot" style="background:#ffd166;box-shadow:0 0 12px #ffd166"></span>
-        <h3>Dip</h3>
-        <p>Natural energy drop — take a walk or handle light tasks.</p>
-        <span class="mono">14:30 – 16:00</span>
-      </div>
-      <div class="state reveal" style="--d:210ms">
-        <span class="dot" style="background:#9f8cff;box-shadow:0 0 12px #9f8cff"></span>
-        <h3>Recovery</h3>
-        <p>Wind down. Steady sets a bedtime that clears tomorrow's debt.</p>
-        <span class="mono">21:00 – sleep</span>
-      </div>
-    </div>
-  </section>
 
-  <!-- FEATURES -->
-  <section class="section shell" id="coach" style="padding-top:0">
-    <div class="section-head reveal">
-      <p class="eyebrow">Built around your baseline</p>
-      <h2>Health guidance that stops pretending everyone has the same body.</h2>
-      <p class="lede">Three engines run against your personal normal — and explain themselves in plain language, the moment you wake.</p>
-    </div>
-    <div class="features">
-      <article class="feature reveal">
-        <span class="ficon" style="background:rgba(52,199,89,0.12);color:var(--emerald)">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        </span>
-        <p class="kicker">Circadian Coach</p>
-        <h3>A schedule shaped around your body.</h3>
-        <p>Deep-work, first meal, exercise window, and wind-down — each timed from your own rhythm, with a "Next" marker so you always know what's coming.</p>
-      </article>
-      <article class="feature reveal" style="--d:80ms">
-        <span class="ficon" style="background:rgba(95,231,255,0.12);color:var(--cyan)">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-        </span>
-        <p class="kicker">Health Radar</p>
-        <h3>A morning confidence score from your own baseline.</h3>
-        <p>Resting HR, HRV, sleep, respiration, temperature and blood oxygen, each compared to what's normal for you — flagged the moment one drifts.</p>
-      </article>
-      <article class="feature reveal" style="--d:160ms">
-        <span class="ficon" style="background:rgba(255,209,102,0.12);color:var(--amber)">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-        </span>
-        <p class="kicker">Recovery &amp; Strain</p>
-        <h3>Rest is treated as signal, not failure.</h3>
-        <p>Daily strain, waking pulse, sleep stages and habit patterns reveal whether today is for pushing, holding, or bouncing back.</p>
-      </article>
-    </div>
-  </section>
+      <figure class="curve">
+        <svg viewBox="0 0 1200 300" role="img" aria-labelledby="curve-title">
+          <title id="curve-title">A predicted energy curve: rising from waking, peaking late morning, dipping mid-afternoon, a second smaller rise, then falling towards sleep.</title>
+          <defs>
+            <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FF9466" stop-opacity=".32"/>
+              <stop offset="1" stop-color="#FF9466" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- x: 06:00 = 0, 24:00 = 1200 (66.7 px per hour) -->
+          <rect class="win peak"     x="200"  y="0" width="267" height="260"/>
+          <rect class="win steady"   x="467"  y="0" width="100" height="260"/>
+          <rect class="win dip"      x="567"  y="0" width="100" height="260"/>
+          <rect class="win recovery" x="1000" y="0" width="200" height="260"/>
+          <path class="area" d="M0 240 C80 236 120 200 170 120 C220 50 300 40 360 60 C430 84 480 130 540 170 C580 196 620 196 660 170 C720 130 760 110 800 116 C880 128 960 190 1040 220 C1100 240 1160 248 1200 250 V260 H0 Z" fill="url(#fill)"/>
+          <path class="line" d="M0 240 C80 236 120 200 170 120 C220 50 300 40 360 60 C430 84 480 130 540 170 C580 196 620 196 660 170 C720 130 760 110 800 116 C880 128 960 190 1040 220 C1100 240 1160 248 1200 250"/>
+          <g class="ticks">
+            <text x="0"    y="292">6am</text>
+            <text x="267"  y="292">10am</text>
+            <text x="533"  y="292">2pm</text>
+            <text x="800"  y="292">6pm</text>
+            <text x="1067" y="292">10pm</text>
+          </g>
+        </svg>
+      </figure>
 
-  <!-- PRODUCT TOUR -->
-  <section class="section shell" id="tour" style="padding-top:0">
-    <div class="section-head center reveal">
-      <p class="eyebrow" style="justify-content:center">A complete morning briefing</p>
-      <h2>Five tabs. The whole picture.</h2>
-      <p class="lede">Every screen is real Steady — built in SwiftUI, rendered on device. Swipe through the surfaces you'll live in each morning.</p>
-    </div>
-    <div class="tour-rail reveal" role="list">
-      <div class="tour-item" role="listitem">
-        <div class="device"><span class="island"></span><img src="assets/today.png" alt="Today screen — energy orb, scores and last night's sleep" width="1170" height="2532" loading="lazy"></div>
-        <div class="tour-cap"><span class="n">Today</span><h3>Your morning, summarised</h3><p>Energy state, three core scores, and last night's sleep — the first thing you see.</p></div>
-      </div>
-      <div class="tour-item" role="listitem">
-        <div class="device"><span class="island"></span><img src="assets/today-schedule.png" alt="Energy curve and personalised daily schedule" width="1170" height="2532" loading="lazy"></div>
-        <div class="tour-cap"><span class="n">Schedule</span><h3>Energy curve + your plan</h3><p>A predicted energy graph and a schedule of deep work, meals, exercise and wind-down.</p></div>
-      </div>
-      <div class="tour-item" role="listitem">
-        <div class="device"><span class="island"></span><img src="assets/health.png" alt="Health screen with a confidence score of 93 and recovery detail" width="1170" height="2532" loading="lazy"></div>
-        <div class="tour-cap"><span class="n">Health</span><h3>Confidence at a glance</h3><p>One score, a STEADY badge, recovery state, and every signal versus your normal.</p></div>
-      </div>
-      <div class="tour-item" role="listitem">
-        <div class="device"><span class="island"></span><img src="assets/trends.png" alt="Trends screen with health confidence charted over time" width="1170" height="2532" loading="lazy"></div>
-        <div class="tour-cap"><span class="n">Trends</span><h3>Where you're heading</h3><p>Health, sleep, recovery and strain charted over 7, 30 or 90 days — with direction.</p></div>
-      </div>
-      <div class="tour-item" role="listitem">
-        <div class="device"><span class="island"></span><img src="assets/insights.png" alt="Insights screen with weekly summary and habit patterns" width="1170" height="2532" loading="lazy"></div>
-        <div class="tour-cap"><span class="n">Insights</span><h3>What's moving the needle</h3><p>Week-over-week deltas and habit patterns — alcohol, exercise and caffeine, quantified.</p></div>
-      </div>
-      <div class="tour-item" role="listitem">
-        <div class="device"><span class="island"></span><img src="assets/settings.png" alt="Settings screen with profile, premium and notification controls" width="1170" height="2532" loading="lazy"></div>
-        <div class="tour-cap"><span class="n">Settings</span><h3>Yours to tune</h3><p>Profile, notifications and Apple Watch mirroring — calm by default, never noisy.</p></div>
-      </div>
-    </div>
-    <p class="tour-hint reveal">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      Swipe or scroll to explore all five tabs
-    </p>
-  </section>
+      <ol class="windows">
+        <li class="peak"><h3>Peak</h3><p>Your sharpest window. Keep it for deep work and hard decisions.</p><span class="time">9am to 1pm</span></li>
+        <li class="steady"><h3>Steady</h3><p>Even, reliable energy. Good for meetings, admin and momentum.</p><span class="time">1pm to 2:30pm</span></li>
+        <li class="dip"><h3>Dip</h3><p>A natural drop. Take a walk or pick up lighter tasks.</p><span class="time">2:30pm to 4pm</span></li>
+        <li class="recovery"><h3>Recovery</h3><p>Wind down. Steady sets a bedtime that clears tomorrow's sleep debt.</p><span class="time">9pm to sleep</span></li>
+      </ol>
+    </section>
 
-  <!-- RADAR (real Health screenshot) -->
-  <section class="section shell split" id="radar">
-    <div class="reveal">
-      <p class="eyebrow">One glance, full understanding</p>
-      <h2>A calm health radar for mornings that matter.</h2>
-      <p class="lede">Steady compares today to your own recent normal using personalised deviation scoring. The result is a plain-English confidence signal — with the details one tap away when you want them.</p>
-      <div class="radar-list">
-        <span>Health confidence 93 · within your normal range</span>
-        <span>Resting HR 56 bpm · steady</span>
-        <span>HRV 41 ms · within range</span>
-        <span class="amber">Breathing 15 br/min · higher than usual</span>
+    <!-- ENGINES -->
+    <section class="engines">
+      <div class="section-head">
+        <h2>Guidance built on your body, not an average one.</h2>
+        <p class="lede">Three engines run against your personal normal and explain themselves in plain English the moment you wake.</p>
       </div>
-    </div>
-    <div class="split-device reveal" style="--d:100ms">
-      <div class="glow"></div>
-      <div class="device"><span class="island"></span><img src="assets/health.png" alt="Steady Health screen with a confidence score of 93 and signal breakdown" width="1170" height="2532" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- APPLE WATCH -->
-  <section class="section shell watch-band" id="watch">
-    <div class="watch-band-glow" aria-hidden="true"></div>
-    <div class="section-head center reveal">
-      <p class="eyebrow" style="justify-content:center">On your wrist</p>
-      <h2>Steady lives on your wrist, too.</h2>
-      <p class="lede">The native watchOS app mirrors your scores, energy state and next window so they're a glance away — plus watch-only tools built for moments your phone isn't in your hand.</p>
-    </div>
-    <div class="watch-row reveal" role="list">
-      <div class="watch-card" role="listitem">
-        <div class="watch-frame"><img src="assets/watch-today.png" alt="Apple Watch showing today's energy state and Health 94, Recovery 59, Sleep 83" width="416" height="496" loading="lazy"></div>
-        <span class="wc-n">Daily</span>
-        <h3>Today, at a glance</h3>
-        <p>Your energy state and the three core scores the moment you raise your wrist.</p>
+      <div class="engine-list">
+        <article>
+          <h3><span class="mark peak" aria-hidden="true"></span>Circadian coach</h3>
+          <p>Deep work, first meal, exercise and wind-down, each timed from your own rhythm, with a marker showing what comes next.</p>
+        </article>
+        <article>
+          <h3><span class="mark steady" aria-hidden="true"></span>Health radar</h3>
+          <p>Resting heart rate, HRV, sleep, breathing, temperature and blood oxygen, each compared with what's normal for you and flagged the moment one drifts.</p>
+        </article>
+        <article>
+          <h3><span class="mark recovery" aria-hidden="true"></span>Recovery and strain</h3>
+          <p>Daily strain, sleep stages and your logged habits show whether today is for pushing, holding steady or bouncing back.</p>
+        </article>
       </div>
-      <div class="watch-card" role="listitem">
-        <div class="watch-frame"><img src="assets/watch-health.png" alt="Apple Watch showing a health score of 94 with a STEADY badge" width="416" height="496" loading="lazy"></div>
-        <span class="wc-n">Health</span>
-        <h3>One number, full confidence</h3>
-        <p>The health score and STEADY badge, with recovery and sleep right underneath.</p>
+    </section>
+
+    <!-- TOUR -->
+    <section class="tour" id="tour">
+      <div class="section-head">
+        <h2>Five tabs. The whole picture.</h2>
+        <p class="lede">These are real Steady screens, shown with sample data. Scroll sideways through the places you'll check each morning.</p>
       </div>
-      <div class="watch-card" role="listitem">
-        <div class="watch-frame"><img src="assets/watch-more.png" alt="Apple Watch menu with Trends, Smart Alarm, Lone Worker and Log Habits" width="416" height="496" loading="lazy"></div>
-        <span class="wc-n">More</span>
-        <h3>Tools, one tap away</h3>
-        <p>Trends, Smart Alarm, Lone Worker and habit logging — built for the watch.</p>
+      <div class="rail" role="list" tabindex="0" aria-label="App screens">
+        <figure role="listitem"><div class="device"><img src="assets/today.jpg" alt="Today: energy state and three core scores" width="780" height="1688" loading="lazy"></div><figcaption><b>Today</b> Your energy state, core scores and last night's sleep, first thing.</figcaption></figure>
+        <figure role="listitem"><div class="device"><img src="assets/today-schedule.jpg" alt="Energy curve and a personalised daily schedule" width="780" height="1688" loading="lazy"></div><figcaption><b>Your plan</b> A predicted energy curve and a schedule for deep work, meals, exercise and wind-down.</figcaption></figure>
+        <figure role="listitem"><div class="device"><img src="assets/health.jpg" alt="Health: a score of 95 with recovery detail" width="780" height="1688" loading="lazy"></div><figcaption><b>Health</b> One score, your recovery state and every signal against your normal.</figcaption></figure>
+        <figure role="listitem"><div class="device"><img src="assets/trends.jpg" alt="Trends: health confidence over seven days" width="780" height="1688" loading="lazy"></div><figcaption><b>Trends</b> Health, sleep, recovery and strain over 7, 30 or 90 days, with direction.</figcaption></figure>
+        <figure role="listitem"><div class="device"><img src="assets/insights.jpg" alt="Insights: weekly summary and focus alignment" width="780" height="1688" loading="lazy"></div><figcaption><b>Insights</b> Week-on-week changes and how habits like alcohol and caffeine move your numbers.</figcaption></figure>
+        <figure role="listitem"><div class="device"><img src="assets/settings.jpg" alt="Settings: profile, plan and notifications" width="780" height="1688" loading="lazy"></div><figcaption><b>Settings</b> Profile, notifications and Apple Watch, calm by default.</figcaption></figure>
       </div>
-    </div>
-    <div class="watch-feats reveal">
-      <span class="watch-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2 2"/></svg>Glanceable scores</span>
-      <span class="watch-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/></svg>Smart Alarm</span>
-      <span class="watch-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>Lone Worker safety</span>
-      <span class="watch-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>One-tap habit logging</span>
-    </div>
-  </section>
+    </section>
 
-  <!-- SCIENCE -->
-  <section class="section shell science" id="science">
-    <div class="reveal">
-      <p class="eyebrow">Science without the panic</p>
-      <h2>Personalised z-scores, weighted signals, responsible framing.</h2>
-      <p class="lede">Steady is designed for wellness awareness, not diagnosis. It looks for multi-signal patterns and explains them as body context: when to recover, when to watch, and when your signals are returning to normal.</p>
-    </div>
-    <div class="matrix reveal" style="--d:100ms">
-      <div><span class="sig">HRV</span><span class="lab">baseline</span></div>
-      <div><span class="sig">resting HR</span><span class="lab">variance</span></div>
-      <div><span class="sig">sleep</span><span class="lab">baseline</span></div>
-      <div><span class="sig">respiration</span><span class="lab">variance</span></div>
-      <div><span class="sig">temperature</span><span class="lab">baseline</span></div>
-      <div><span class="sig">strain</span><span class="lab">variance</span></div>
-    </div>
-  </section>
+    <!-- RADAR -->
+    <section class="radar split">
+      <div>
+        <h2>A calm health check for the mornings that matter.</h2>
+        <p class="lede">Steady compares today with your own recent normal and turns it into one plain-English signal. The detail is a tap away when you want it.</p>
+        <dl class="readings">
+          <div><dt>Health</dt><dd>95, within your normal</dd></div>
+          <div><dt>Resting heart rate</dt><dd>56 bpm, steady</dd></div>
+          <div><dt>HRV</dt><dd>51 ms, within range</dd></div>
+          <div class="watch-out"><dt>Breathing rate</dt><dd>15 per minute, higher than usual</dd></div>
+        </dl>
+      </div>
+      <figure class="split-phone"><div class="device"><img src="assets/health.jpg" alt="Steady's Health screen with a score of 95" width="780" height="1688" loading="lazy"></div></figure>
+    </section>
 
-  <!-- QUOTE -->
-  <section class="section shell quote reveal">
-    <blockquote>“The app reshapes itself around what's already happening — <span class="grad">you never reorganise your day to fit it.</span>”</blockquote>
-    <span class="by">Steady design principle № 1</span>
-  </section>
+    <!-- WATCH -->
+    <section class="watch split" id="watch">
+      <div>
+        <h2>On your wrist, too.</h2>
+        <p class="lede">The watchOS app keeps your scores, energy state and next window a glance away, with tools for the moments your phone isn't in your hand.</p>
+      </div>
+      <ul class="signals watch-list" aria-label="On Apple Watch">
+        <li>Today at a glance<span>Your energy state and core scores when you raise your wrist.</span></li>
+        <li>Smart Alarm<span>Wakes you in your lightest sleep stage, within a window you choose.</span></li>
+        <li>Lone Worker safety<span>Timed check-ins that alert your emergency contacts if you don't respond.</span></li>
+        <li>One-tap habit logging<span>Caffeine, alcohol, exercise and more, logged in a second.</span></li>
+      </ul>
+    </section>
 
-  <!-- PRIVACY -->
-  <section class="section shell privacy" id="privacy">
-    <div class="privacy-panel reveal">
-      <p class="eyebrow">Private by design</p>
+    <!-- SCIENCE -->
+    <section class="science split">
+      <div>
+        <h2>Careful science, calmly explained.</h2>
+        <p class="lede">Steady scores each signal against your own baseline and looks for patterns across several at once. It's built for wellness awareness, not diagnosis, so it tells you when to recover, when to keep an eye on things and when you're back to normal.</p>
+      </div>
+      <ul class="signals" aria-label="Signals Steady compares with your baseline">
+        <li>Heart rate variability</li>
+        <li>Resting heart rate</li>
+        <li>Sleep duration and stages</li>
+        <li>Breathing rate</li>
+        <li>Wrist temperature</li>
+        <li>Blood oxygen</li>
+      </ul>
+    </section>
+
+    <section class="quote">
+      <blockquote>The app reshapes itself around what's already happening. You never reorganise your day to fit it.</blockquote>
+      <p>The first design principle behind Steady</p>
+    </section>
+
+    <section class="privacy" id="privacy">
       <h2>No accounts. No servers. Your health data stays yours.</h2>
-      <p class="lede">Processing happens on your iPhone and Apple Watch. Steady uses your HealthKit context to benefit you — not to build a profile somewhere else. Zero analytics. Zero exceptions.</p>
-    </div>
-  </section>
+      <p class="lede">Everything is worked out on your iPhone and Apple Watch. Steady uses HealthKit to help you, not to build a profile somewhere else. No analytics, no exceptions.</p>
+    </section>
 
-  <!-- FINAL CTA -->
-  <section class="final shell" id="download">
-    <p class="eyebrow reveal" style="justify-content:center">Steady Health</p>
-    <h2 class="reveal">Wake up with the plan your body has been trying to give you.</h2>
-    <div class="reveal" style="--d:80ms; display:flex; justify-content:center; margin-top:6px;">
-      <a class="btn-appstore" href="https://apps.apple.com/app/steady-health/id6761733543" aria-label="Download Steady on the App Store">
+    <section class="closing" id="download">
+      <div class="closing-horizon" aria-hidden="true"></div>
+      <h2>Wake up with the plan your body has been trying to give you.</h2>
+      <a class="appstore" href="https://apps.apple.com/app/steady-health/id6761733543" aria-label="Download Steady on the App Store">
         <svg viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-        <span class="as-text"><span class="as-sm">Download on the</span><span class="as-lg">App Store</span></span>
+        <span><small>Download on the</small>App Store</span>
       </a>
-    </div>
-    <p class="reveal" style="--d:140ms; margin-top:18px; color:var(--muted); font-family:'IBM Plex Mono',monospace; font-size:0.78rem;">Free · iPhone + Apple Watch required</p>
-  </section>
+      <p class="fine">Free to download. Needs an iPhone and an Apple Watch.</p>
+    </section>
+  </main>
 
-  <!-- FOOTER -->
-  <footer class="footer shell">
-    <div class="footer-inner">
-      <a class="brand" href="#top"><img src="assets/app-icon.png" alt="Steady">Steady</a>
-      <div class="footer-links">
-        <a href="#tour">Product</a>
-        <a href="#watch">Apple Watch</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/support">Support</a>
-        <a href="mailto:support@steady-health.app">Contact</a>
-      </div>
-      <span class="copy">© 2026 Steady Health</span>
-    </div>
+  <footer class="footer">
+    <a class="brand" href="#top"><img src="assets/app-icon.png" alt="" width="24" height="24">Steady</a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/support">Support</a>
+      <a href="mailto:support@steady-health.app">Contact</a>
+    </nav>
+    <span class="copy">© 2026 Steady Health</span>
   </footer>
 
-  <script src="site.js"></script>
+  <script src="site.js?v=3"></script>
 </body>
 </html>
