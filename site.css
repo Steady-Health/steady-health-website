@@ -1,4 +1,4 @@
-/* Steady — "Daybreak" identity.
+/* Steady - "Daybreak" identity.
    Warm ink night, sand type, an apricot sunrise. One signature moment
    (the hero redraws the app icon); everything else stays quiet. */
 
@@ -123,7 +123,7 @@ main > section, .hero { scroll-margin-top: 72px; }
 }
 .nav-links a:hover { color: var(--sand); }
 
-/* App Store badge — Apple's black badge with a hairline. */
+/* App Store badge - Apple's black badge with a hairline. */
 .appstore {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 10px 20px 10px 16px;

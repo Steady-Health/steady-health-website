@@ -1,4 +1,4 @@
-/* Steady Health — app.js */
+/* Steady Health - app.js */
 
 // ─── COUNT-UP ANIMATION ───
 function animateCount(el, target, duration = 1200) {
